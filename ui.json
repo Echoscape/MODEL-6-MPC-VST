@@ -1,0 +1,490 @@
+{
+  "kit": {
+    "theme": "mono",
+    "accent": "ffffc23d"
+  },
+  "qlinkGroups": "rows",
+  "style": {
+    "background": "ff111015",
+    "text": "fff4f1ea",
+    "muted": "ffc9c3b8"
+  },
+  "pages": [
+    {
+      "name": "BOARD",
+      "background": "bg_board.png",
+      "art": [
+        {
+          "image": "mini_amp_top.png",
+          "x": 23,
+          "y": 30,
+          "w": 1238,
+          "h": 156,
+          "param": "Amp On",
+          "frames": 2
+        },
+        {
+          "image": "mini_amp_ctl.png",
+          "x": 23,
+          "y": 186,
+          "w": 1238,
+          "h": 127,
+          "param": "Amp On",
+          "frames": 2
+        },
+        {
+          "image": "mini_dist_top.png",
+          "x": 23,
+          "y": 330,
+          "w": 278,
+          "h": 157,
+          "param": "Dist On",
+          "frames": 2
+        },
+        {
+          "image": "mini_dist_fs.png",
+          "x": 23,
+          "y": 487,
+          "w": 278,
+          "h": 127,
+          "param": "Dist On",
+          "frames": 2
+        },
+        {
+          "image": "mini_mod_top.png",
+          "x": 343,
+          "y": 330,
+          "w": 278,
+          "h": 157,
+          "param": "Mod On",
+          "frames": 2
+        },
+        {
+          "image": "mini_mod_fs.png",
+          "x": 343,
+          "y": 487,
+          "w": 278,
+          "h": 127,
+          "param": "Mod On",
+          "frames": 2
+        },
+        {
+          "image": "mini_filter_top.png",
+          "x": 663,
+          "y": 330,
+          "w": 278,
+          "h": 157,
+          "param": "Filter On",
+          "frames": 2
+        },
+        {
+          "image": "mini_filter_fs.png",
+          "x": 663,
+          "y": 487,
+          "w": 278,
+          "h": 127,
+          "param": "Filter On",
+          "frames": 2
+        },
+        {
+          "image": "mini_delay_top.png",
+          "x": 983,
+          "y": 330,
+          "w": 278,
+          "h": 157,
+          "param": "Delay On",
+          "frames": 2
+        },
+        {
+          "image": "mini_delay_fs.png",
+          "x": 983,
+          "y": 487,
+          "w": 278,
+          "h": 127,
+          "param": "Delay On",
+          "frames": 2
+        }
+      ],
+      "controls": [
+        "empty",
+        "empty",
+        "empty",
+        "empty",
+        {
+          "param": "Amp On",
+          "widget": "switch"
+        },
+        {
+          "param": "Input",
+          "widget": "knob",
+          "polarity": "bipolar"
+        },
+        {
+          "param": "Mix",
+          "widget": "knob"
+        },
+        {
+          "param": "Volume",
+          "widget": "knob"
+        },
+        "empty",
+        "empty",
+        "empty",
+        "empty",
+        {
+          "param": "Dist On",
+          "widget": "switch"
+        },
+        {
+          "param": "Mod On",
+          "widget": "switch"
+        },
+        {
+          "param": "Filter On",
+          "widget": "switch"
+        },
+        {
+          "param": "Delay On",
+          "widget": "switch"
+        }
+      ]
+    },
+    {
+      "name": "DIST",
+      "background": "bg_dist.png",
+      "controls": [
+        {
+          "param": "Dist Model",
+          "widget": "knob",
+          "overlay": "menu"
+        },
+        {
+          "param": "Drive",
+          "widget": "knob"
+        },
+        {
+          "param": "Dist Level",
+          "widget": "knob"
+        },
+        "empty",
+        {
+          "param": "Dist Bass",
+          "widget": "knob",
+          "polarity": "bipolar"
+        },
+        {
+          "param": "Dist Mid",
+          "widget": "knob",
+          "polarity": "bipolar"
+        },
+        {
+          "param": "Dist Treble",
+          "widget": "knob",
+          "polarity": "bipolar"
+        },
+        "empty",
+        "empty",
+        "empty",
+        "empty",
+        "empty",
+        "empty",
+        {
+          "param": "Dist On",
+          "widget": "switch"
+        },
+        "empty",
+        "empty"
+      ],
+      "art": [
+        {
+          "image": "led_dist.png",
+          "x": 140,
+          "y": 468,
+          "w": 160,
+          "h": 160,
+          "param": "Dist On",
+          "frames": 2
+        }
+      ]
+    },
+    {
+      "name": "MOD",
+      "background": "bg_mod.png",
+      "controls": [
+        {
+          "param": "Mod Model",
+          "widget": "knob",
+          "overlay": "menu"
+        },
+        {
+          "param": "Speed",
+          "widget": "knob",
+          "visibleWhen": {
+            "param": "Mod Sync",
+            "choice": "Off"
+          }
+        },
+        {
+          "param": "Depth",
+          "widget": "knob"
+        },
+        {
+          "param": "Tweak",
+          "widget": "knob"
+        },
+        {
+          "param": "Mod Sync",
+          "widget": "knob",
+          "overlay": "menu"
+        },
+        {
+          "param": "Mod Mix",
+          "widget": "knob"
+        },
+        "empty",
+        "empty",
+        "empty",
+        "empty",
+        "empty",
+        "empty",
+        "empty",
+        {
+          "param": "Mod On",
+          "widget": "switch"
+        },
+        "empty",
+        "empty"
+      ],
+      "art": [
+        {
+          "image": "led_mod.png",
+          "x": 140,
+          "y": 468,
+          "w": 160,
+          "h": 160,
+          "param": "Mod On",
+          "frames": 2
+        }
+      ]
+    },
+    {
+      "name": "FILTER",
+      "background": "bg_filter.png",
+      "controls": [
+        {
+          "param": "Filter Model",
+          "widget": "knob",
+          "overlay": "menu"
+        },
+        {
+          "param": "Freq",
+          "widget": "knob"
+        },
+        {
+          "param": "Q",
+          "widget": "knob"
+        },
+        {
+          "param": "Sens",
+          "widget": "knob"
+        },
+        {
+          "param": "Filt Speed",
+          "widget": "knob"
+        },
+        {
+          "param": "Filter Mix",
+          "widget": "knob"
+        },
+        {
+          "param": "Order",
+          "widget": "switch"
+        },
+        "empty",
+        "empty",
+        "empty",
+        "empty",
+        "empty",
+        "empty",
+        {
+          "param": "Filter On",
+          "widget": "switch"
+        },
+        "empty",
+        "empty"
+      ],
+      "art": [
+        {
+          "image": "led_filter.png",
+          "x": 140,
+          "y": 468,
+          "w": 160,
+          "h": 160,
+          "param": "Filter On",
+          "frames": 2
+        }
+      ]
+    },
+    {
+      "name": "DELAY",
+      "background": "bg_delay.png",
+      "controls": [
+        {
+          "param": "Delay Model",
+          "widget": "knob",
+          "overlay": "menu"
+        },
+        {
+          "param": "Dly Sync",
+          "widget": "switch"
+        },
+        {
+          "param": "Time",
+          "widget": "knob",
+          "visibleWhen": {
+            "param": "Dly Sync",
+            "choice": "Free"
+          }
+        },
+        {
+          "param": "Division",
+          "widget": "knob",
+          "overlay": "menu",
+          "visibleWhen": {
+            "param": "Dly Sync",
+            "choice": "Sync"
+          }
+        },
+        {
+          "param": "Repeats",
+          "widget": "knob"
+        },
+        {
+          "param": "Dly Tone",
+          "widget": "knob"
+        },
+        {
+          "param": "Dly Mod",
+          "widget": "knob"
+        },
+        {
+          "param": "Delay Mix",
+          "widget": "knob"
+        },
+        "empty",
+        "empty",
+        "empty",
+        "empty",
+        "empty",
+        {
+          "param": "Delay On",
+          "widget": "switch"
+        },
+        "empty",
+        "empty"
+      ],
+      "art": [
+        {
+          "image": "led_delay.png",
+          "x": 140,
+          "y": 468,
+          "w": 160,
+          "h": 160,
+          "param": "Delay On",
+          "frames": 2
+        },
+        {
+          "image": "sync_note.png",
+          "x": 663,
+          "y": 45,
+          "w": 278,
+          "h": 107,
+          "visibleWhen": {
+            "param": "Dly Sync",
+            "choice": "Sync"
+          }
+        },
+        {
+          "image": "free_note.png",
+          "x": 983,
+          "y": 45,
+          "w": 278,
+          "h": 107,
+          "visibleWhen": {
+            "param": "Dly Sync",
+            "choice": "Free"
+          }
+        }
+      ]
+    },
+    {
+      "name": "AMP",
+      "background": "bg_amp.png",
+      "controls": [
+        {
+          "param": "Amp Model",
+          "widget": "knob",
+          "overlay": "menu"
+        },
+        {
+          "param": "Cab",
+          "widget": "knob",
+          "overlay": "menu"
+        },
+        {
+          "param": "Amp Drive",
+          "widget": "knob"
+        },
+        {
+          "param": "Amp Level",
+          "widget": "knob"
+        },
+        {
+          "param": "Bass",
+          "widget": "knob",
+          "polarity": "bipolar"
+        },
+        {
+          "param": "Middle",
+          "widget": "knob",
+          "polarity": "bipolar"
+        },
+        {
+          "param": "Treble",
+          "widget": "knob",
+          "polarity": "bipolar"
+        },
+        {
+          "param": "Presence",
+          "widget": "knob",
+          "polarity": "bipolar"
+        },
+        {
+          "param": "Reverb",
+          "widget": "knob"
+        },
+        "empty",
+        "empty",
+        "empty",
+        "empty",
+        {
+          "param": "Amp On",
+          "widget": "switch"
+        },
+        "empty",
+        "empty"
+      ],
+      "art": [
+        {
+          "image": "led_amp.png",
+          "x": 140,
+          "y": 468,
+          "w": 160,
+          "h": 160,
+          "param": "Amp On",
+          "frames": 2
+        }
+      ]
+    }
+  ]
+}

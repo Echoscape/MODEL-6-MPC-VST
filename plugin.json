@@ -1,0 +1,47 @@
+{
+  "name": "Model 6",
+  "manufacturer": "ECHOSCAPE",
+  "version": "1.0.0",
+  "sdk-version": "1.2",
+  "format": "vst2",
+  "kind": "effect",
+  "uid": "EDJX",
+  "numInputs": 2,
+  "numOutputs": 2,
+  "category": "Effect",
+  "shortName": "Model 6",
+  "knobs": [
+    {
+      "parameter": 37,
+      "label": "Drive"
+    },
+    {
+      "parameter": 42,
+      "label": "Reverb"
+    },
+    {
+      "parameter": 34,
+      "label": "Echo"
+    }
+  ],
+  "shiftKnobs": [
+    {
+      "parameter": 35,
+      "label": "Amp"
+    },
+    {
+      "parameter": 31,
+      "label": "Repeats"
+    },
+    {
+      "parameter": 0,
+      "label": "Volume"
+    }
+  ],
+  "file32": "VST/model-6-arm32.so",
+  "file64": "VST/model-6-arm64.so",
+  "description": "Model 6: a five-pedal modeling board for the MPC - distortion, modulation, filter, delay and amp modeler, each with its own illustrated page.",
+  "author": "ECHOSCAPE",
+  "url": "https://www.thumpermusic.us/",
+  "license": "MIT"
+}
